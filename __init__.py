@@ -1,0 +1,1 @@
+from .mg24 import main_menu
